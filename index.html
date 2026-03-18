@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ayswarya Panda — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- Canvas for particles -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- Navigation -->
+  <nav class="nav" id="navbar">
+    <div class="nav-logo">AP<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#activities">Activities</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#hero" class="mobile-link">Home</a></li>
+      <li><a href="#about" class="mobile-link">About</a></li>
+      <li><a href="#skills" class="mobile-link">Skills</a></li>
+      <li><a href="#projects" class="mobile-link">Projects</a></li>
+      <li><a href="#activities" class="mobile-link">Activities</a></li>
+      <li><a href="#contact" class="mobile-link">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <div class="hero-tag reveal-up">
+        <span class="tag-dot"></span> Available for Opportunities
+      </div>
+      <h1 class="hero-name reveal-up delay-1">
+        Ayswarya<br/><span class="stroke-text">Panda</span>
+      </h1>
+      <div class="hero-role reveal-up delay-2">
+        <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc reveal-up delay-3">
+        B.Tech EEE Student · Web Developer · Creative Problem Solver<br/>
+        Building digital experiences that blend creativity with code.
+      </p>
+      <div class="hero-cta reveal-up delay-4">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right delay-2">
+      <div class="avatar-ring">
+        <div class="avatar-inner">
+          <div class="avatar-initials">AP</div>
+        </div>
+        <div class="ring ring-1"></div>
+        <div class="ring ring-2"></div>
+        <div class="ring ring-3"></div>
+        <div class="float-badge badge-1"><span>HTML</span></div>
+        <div class="float-badge badge-2"><span>CSS</span></div>
+        <div class="float-badge badge-3"><span>JS</span></div>
+        <div class="float-badge badge-4"><span>Python</span></div>
+        <div class="float-badge badge-5"><span>AWS</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about section" id="about">
+    <div class="section-label reveal-up"><span>01</span> About Me</div>
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <h2>Passionate about <span class="accent">building</span> the web</h2>
+        <p>I'm a 3rd-year B.Tech student in Electrical and Electronics Engineering at AITAM, Tekkali, with a strong inclination toward web development. My passion lies in building clean, user-friendly interfaces that solve real problems.</p>
+        <p>I believe web development is the perfect intersection of creativity and logic — and I'm committed to mastering it one project at a time.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <div class="stat-num">9.01</div>
+            <div class="stat-label">CGPA</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2+</div>
+            <div class="stat-label">Projects</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">2027</div>
+            <div class="stat-label">Graduating</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-card reveal-right">
+        <div class="card-inner">
+          <div class="card-row">
+            <div class="card-icon">🎓</div>
+            <div>
+              <div class="card-title">Education</div>
+              <div class="card-val">B.Tech EEE — AITAM, Tekkali</div>
+            </div>
+          </div>
+          <div class="card-row">
+            <div class="card-icon">📍</div>
+            <div>
+              <div class="card-title">Location</div>
+              <div class="card-val">India</div>
+            </div>
+          </div>
+          <div class="card-row">
+            <div class="card-icon">💡</div>
+            <div>
+              <div class="card-title">Focus</div>
+              <div class="card-val">Web Development &amp; UI Design</div>
+            </div>
+          </div>
+          <div class="card-row">
+            <div class="card-icon">🌐</div>
+            <div>
+              <div class="card-title">Languages</div>
+              <div class="card-val">English · Hindi · Telugu · Odia</div>
+            </div>
+          </div>
+          <div class="card-row">
+            <div class="card-icon">⚡</div>
+            <div>
+              <div class="card-title">Status</div>
+              <div class="card-val green-text">Open to opportunities</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="skills section" id="skills">
+    <div class="section-label reveal-up"><span>02</span> Skills &amp; Tools</div>
+    <h2 class="section-title reveal-up">My Technical <span class="accent">Arsenal</span></h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal-up delay-1" data-level="95">
+        <div class="skill-icon">🌐</div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+        <div class="skill-pct">95%</div>
+      </div>
+      <div class="skill-card reveal-up delay-2" data-level="90">
+        <div class="skill-icon">🎨</div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+        <div class="skill-pct">90%</div>
+      </div>
+      <div class="skill-card reveal-up delay-3" data-level="60">
+        <div class="skill-icon">⚡</div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="60"></div></div>
+        <div class="skill-pct">60%</div>
+      </div>
+      <div class="skill-card reveal-up delay-4" data-level="75">
+        <div class="skill-icon">🐍</div>
+        <div class="skill-name">Python</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+        <div class="skill-pct">75%</div>
+      </div>
+      <div class="skill-card reveal-up delay-1">
+        <div class="skill-icon">⚙️</div>
+        <div class="skill-name">C Language</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+        <div class="skill-pct">70%</div>
+      </div>
+      <div class="skill-card reveal-up delay-2">
+        <div class="skill-icon">☁️</div>
+        <div class="skill-name">AWS (Basics)</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="40"></div></div>
+        <div class="skill-pct">40%</div>
+      </div>
+      <div class="skill-card reveal-up delay-3">
+        <div class="skill-icon">🔌</div>
+        <div class="skill-name">PCB Designing</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="50"></div></div>
+        <div class="skill-pct">50%</div>
+      </div>
+      <div class="skill-card reveal-up delay-4">
+        <div class="skill-icon">📱</div>
+        <div class="skill-name">Responsive Design</div>
+        <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+        <div class="skill-pct">85%</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects section" id="projects">
+    <div class="section-label reveal-up"><span>03</span> Projects</div>
+    <h2 class="section-title reveal-up">What I've <span class="accent">Built</span></h2>
+    <div class="projects-grid">
+
+      <div class="project-card reveal-up delay-1">
+        <div class="project-header">
+          <div class="project-num">01</div>
+          <div class="project-links">
+            <span class="project-tag">Web App</span>
+          </div>
+        </div>
+        <h3 class="project-title">EV Friend</h3>
+        <p class="project-desc">A web-based platform connecting electric vehicle users with charging station providers — enabling users to locate, book, and review charging facilities with ease.</p>
+        <ul class="project-features">
+          <li><span>⚡</span> EV Charging Locator — find nearby stations</li>
+          <li><span>📅</span> Booking &amp; Review System</li>
+          <li><span>🎨</span> Clean, accessible UI with HTML &amp; CSS</li>
+          <li><span>🌱</span> Promotes eco-friendly transportation</li>
+        </ul>
+        <div class="project-tech">
+          <span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+
+      <div class="project-card reveal-up delay-2">
+        <div class="project-header">
+          <div class="project-num">02</div>
+          <div class="project-links">
+            <span class="project-tag">UI/UX</span>
+          </div>
+        </div>
+        <h3 class="project-title">Pixelic Nova Studio</h3>
+        <p class="project-desc">A collaborative web interface project focused on building responsive and interactive UI components, elevating user engagement through thoughtful design and performance.</p>
+        <ul class="project-features">
+          <li><span>📐</span> Fully responsive web interface</li>
+          <li><span>✨</span> Interactive UI components</li>
+          <li><span>🔲</span> Structured, consistent layout design</li>
+          <li><span>🚀</span> Optimized for smooth performance</li>
+        </ul>
+        <div class="project-tech">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Activities Section -->
+  <section class="activities section" id="activities">
+    <div class="section-label reveal-up"><span>04</span> Activities</div>
+    <h2 class="section-title reveal-up">Beyond <span class="accent">the Code</span></h2>
+    <div class="timeline">
+      <div class="timeline-item reveal-left delay-1">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-year">2025</div>
+          <div class="tl-title">STEPCON Startup Idea Presentations</div>
+          <div class="tl-org">GMRIT, Rajam</div>
+          <p>Presented innovative startup ideas, sharpening entrepreneurial thinking and pitching skills.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-left delay-2">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-year">2024</div>
+          <div class="tl-title">Smart India Hackathon (SIH)</div>
+          <div class="tl-org">National Level</div>
+          <p>Participated in India's largest hackathon, developing real-world tech solutions under pressure.</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal-left delay-3">
+        <div class="tl-dot"></div>
+        <div class="tl-content">
+          <div class="tl-year">2024</div>
+          <div class="tl-title">Ideathon 2024</div>
+          <div class="tl-org">IT Department, AITAM</div>
+          <p>Competed in a college-level ideathon, brainstorming and presenting creative digital concepts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact section" id="contact">
+    <div class="section-label reveal-up"><span>05</span> Contact</div>
+    <h2 class="section-title reveal-up">Let's <span class="accent">Connect</span></h2>
+    <p class="contact-sub reveal-up">I'm always open to new opportunities, collaborations, or just a friendly chat about tech!</p>
+    <div class="contact-cards reveal-up delay-1">
+      <a href="mailto:ayswaryapanda0202@gmail.com" class="contact-card">
+        <div class="cc-icon">✉️</div>
+        <div class="cc-label">Email</div>
+        <div class="cc-val">ayswaryapanda0202@gmail.com</div>
+      </a>
+      <a href="tel:+919391444005" class="contact-card">
+        <div class="cc-icon">📞</div>
+        <div class="cc-label">Phone</div>
+        <div class="cc-val">+91 93914 44005</div>
+      </a>
+      <a href="https://www.linkedin.com/in/ayswarya-panda-909a30349/" target="_blank" class="contact-card">
+        <div class="cc-icon">🔗</div>
+        <div class="cc-label">LinkedIn</div>
+        <div class="cc-val">ayswarya-panda-909a30349</div>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">AP<span class="dot">.</span></div>
+      <p>Designed &amp; Built by <strong>Ayswarya Panda</strong> · 2025</p>
+      <p class="footer-quote">"Web development allows me to combine creativity with problem-solving."</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
